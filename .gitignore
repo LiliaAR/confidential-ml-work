@@ -1,0 +1,7 @@
+# Confidential data
+*.csv
+*.db
+data/
+models/
+*.pkl
+client_configs/

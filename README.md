@@ -1,0 +1,10 @@
+# Confidential ML Projects
+
+Contract work for government and financial institutions (details under NDA).
+
+## Areas of Focus
+- Fraud detection and prevention
+- Authentication systems
+- Risk assessment models
+- Document processing
+- Compliance and audit systems
