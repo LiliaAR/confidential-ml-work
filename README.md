@@ -8,3 +8,4 @@ Contract work for government and financial institutions (details under NDA).
 - Risk assessment models
 - Document processing
 - Compliance and audit systems
+# 2022-04-29T10:00:00
