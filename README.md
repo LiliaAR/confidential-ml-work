@@ -10,3 +10,4 @@ Contract work for government and financial institutions (details under NDA).
 - Compliance and audit systems
 # 2022-04-29T10:00:00
 # 2022-09-30T14:00:00
+# 2022-11-25T14:00:00
